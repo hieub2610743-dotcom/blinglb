@@ -1,0 +1,11 @@
+{
+  "smp_forge.title": "Ultra Hardcore Forge",
+  "smp_forge.phase.bellows": "1A · Bellows",
+  "smp_forge.phase.pour": "1B · Pour Mold",
+  "smp_forge.phase.hammer": "2 · Hammering",
+  "smp_forge.phase.quench": "3A · Quench",
+  "smp_forge.phase.assemble": "3B · Rivet Pins",
+  "smp_forge.ash.name": "Forge Ash Slag",
+  "smp_forge.ash.lore": "Remnants of a completely burned forging attempt.",
+  "smp_forge.defect.prefix": "[Defective] "
+}

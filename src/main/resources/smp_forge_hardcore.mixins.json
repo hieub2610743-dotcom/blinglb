@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.smp.forge.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AnvilScreenHandlerAccessor",
+    "ItemStackMixin",
+    "ScreenHandlerMixin"
+  ],
+  "client": [
+    "DrawContextBlingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

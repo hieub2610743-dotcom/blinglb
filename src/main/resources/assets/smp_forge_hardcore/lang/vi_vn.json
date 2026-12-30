@@ -1,0 +1,11 @@
+{
+  "smp_forge.title": "Lò Rèn Siêu Hardcore",
+  "smp_forge.phase.bellows": "1A · Bơm Bễ",
+  "smp_forge.phase.pour": "1B · Rót Khuôn",
+  "smp_forge.phase.hammer": "2 · Đập Phôi",
+  "smp_forge.phase.quench": "3A · Tôi Nước",
+  "smp_forge.phase.assemble": "3B · Chốt Cán",
+  "smp_forge.ash.name": "Tro Xỉ Lò Rèn",
+  "smp_forge.ash.lore": "Phế phẩm cháy thành tro sau mẻ rèn thất bại.",
+  "smp_forge.defect.prefix": "[Phế phẩm] "
+}

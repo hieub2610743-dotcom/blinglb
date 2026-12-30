@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "smp_forge_hardcore",
+  "version": "${version}",
+  "name": "SMP Forge Hardcore",
+  "description": "Minigame rèn đúc kiểu Jacksmith bản SIÊU HARDCORE (5 khâu, UI tương phản cao, tỉ lệ Huyền thoại tối đa 1% kèm phù phép cấp X theo loại công cụ, điểm thấp ra Phế phẩm 50% độ bền & công dụng).",
+  "authors": [
+    "SMP Dev"
+  ],
+  "license": "MIT",
+  "icon": "assets/smp_forge_hardcore/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smp.forge.SmpForgeMod"
+    ],
+    "client": [
+      "com.smp.forge.client.SmpForgeClient"
+    ]
+  },
+  "mixins": [
+    "smp_forge_hardcore.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
